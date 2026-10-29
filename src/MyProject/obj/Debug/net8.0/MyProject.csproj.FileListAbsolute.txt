@@ -1,0 +1,11 @@
+/Users/david/CoPilot/C#/src/MyProject/bin/Debug/net8.0/MyProject.deps.json
+/Users/david/CoPilot/C#/src/MyProject/bin/Debug/net8.0/MyProject.dll
+/Users/david/CoPilot/C#/src/MyProject/bin/Debug/net8.0/MyProject.pdb
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.AssemblyInfoInputs.cache
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.AssemblyInfo.cs
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.csproj.CoreCompileInputs.cache
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.dll
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/refint/MyProject.dll
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/MyProject.pdb
+/Users/david/CoPilot/C#/src/MyProject/obj/Debug/net8.0/ref/MyProject.dll
