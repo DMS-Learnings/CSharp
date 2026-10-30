@@ -24,6 +24,18 @@ public class CalculatorTests
     }
 
     [DataTestMethod]
+    [DataRow(2, 3, 6)]
+    [DataRow(-2, 3, -6)]
+    [DataRow(-2, -3, 6)]
+    [DataRow(0, 7, 0)]
+    public void Multiply_ReturnsProduct(int left, int right, int expected)
+    {
+        var calculator = new Calculator();
+
+        Assert.AreEqual(expected, calculator.Multiply(left, right));
+    }
+
+    [DataTestMethod]
     [DataRow(10, 2, 5)]
     [DataRow(-12, 3, -4)]
     [DataRow(0, 7, 0)]
