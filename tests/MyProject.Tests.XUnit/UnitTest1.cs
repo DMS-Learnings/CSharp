@@ -23,6 +23,18 @@ public class CalculatorTests
     }
 
     [Theory]
+    [InlineData(2, 3, 6)]
+    [InlineData(-2, 3, -6)]
+    [InlineData(-2, -3, 6)]
+    [InlineData(0, 7, 0)]
+    public void Multiply_ReturnsProduct(int left, int right, int expected)
+    {
+        var calculator = new Calculator();
+
+        Assert.Equal(expected, calculator.Multiply(left, right));
+    }
+
+    [Theory]
     [InlineData(10, 2, 5)]
     [InlineData(-12, 3, -4)]
     [InlineData(0, 7, 0)]

@@ -22,6 +22,17 @@ public class CalculatorTests
         Assert.That(calculator.Add(left, right), Is.EqualTo(expected));
     }
 
+    [TestCase(2, 3, 6)]
+    [TestCase(-2, 3, -6)]
+    [TestCase(-2, -3, 6)]
+    [TestCase(0, 7, 0)]
+    public void Multiply_ReturnsProduct(int left, int right, int expected)
+    {
+        var calculator = new Calculator();
+
+        Assert.That(calculator.Multiply(left, right), Is.EqualTo(expected));
+    }
+
     [TestCase(10, 2, 5)]
     [TestCase(-12, 3, -4)]
     [TestCase(0, 7, 0)]
